@@ -1,5 +1,5 @@
 
-## What technologies are used for this project?
+## Tech Stack of this Project
 
 This project is built with:
 
